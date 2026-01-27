@@ -1,0 +1,9 @@
+variable "region" {}
+variable "project" {}
+variable "vpc_cidr" {}
+variable "pub_sub_az1_cidr" {}
+variable "pub_sub_az2_cidr" {}
+variable "prv_app_sub_az1_cidr" {}
+variable "prv_app_sub_az2_cidr" {}
+variable "prv_dbs_sub_az1_cidr" {}
+variable "prv_dbs_sub_az2_cidr" {}
